@@ -2,8 +2,10 @@
 
 ## Unreleased
 
-- Upgrade handoff text says the payment page instead of naming a payment provider. The CLI still only prints a checkout link for a human and does not charge.
-- Add `catalog <project>` for the Pro `GET /catalog` read. Human output lists each event's count, first and last seen, and each property's key, type, presence, and examples. `--json` prints the API response. `--days` is an integer from 1 to 90 (default 7), or pass `--from` and `--to` with an inclusive span of at most 90 days. `--limit` is 1 to 18 and `--property-limit` is 1 to 40. `--cursor` and `--properties-cursor` page events and property keys, and the next command is printed when another page exists.
+## 0.5.44
+
+- #10: Add `catalog <project>` for the Pro `GET /catalog` read. Human output lists each event's count, first and last seen, and each property's key, type, presence, and examples. `--json` prints the API response. `--days` is an integer from 1 to 90 (default 7), or pass `--from` and `--to` with an inclusive span of at most 90 days. `--limit` is 1 to 18 and `--property-limit` is 1 to 40. `--cursor` and `--properties-cursor` page events and property keys, and the next command is printed when another page exists.
+- #12: Upgrade handoff text says the payment page instead of naming a payment provider. The CLI still only prints a checkout link for a human and does not charge.
 
 ## 0.5.43
 
